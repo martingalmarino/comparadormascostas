@@ -22,7 +22,7 @@
     "es_ejemplo": false,
     "fecha_verificacion": "2026-11-05",
     "fuente_url": "https://www.osmasc.com/",
-    "estado": "verificado",
+    "estado": "requiere_revision",
     "coberturas": [
       {
         "item": "Consultas, urgencias, domicilio, especialistas (con topes)"
@@ -85,7 +85,7 @@
     "es_ejemplo": false,
     "fecha_verificacion": "2026-11-05",
     "fuente_url": "https://www.osmasc.com/",
-    "estado": "verificado",
+    "estado": "requiere_revision",
     "coberturas": [
       {
         "item": "Consultas y urgencias (topes $30.000-$50.000)"
